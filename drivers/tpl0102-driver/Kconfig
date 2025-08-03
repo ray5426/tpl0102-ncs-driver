@@ -1,0 +1,3 @@
+config EEG_TEST_MODE
+	bool "data simulation for dubugging BLE"
+	default n
